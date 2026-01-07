@@ -6,8 +6,7 @@ Custom iOS keyboard that converts speech to text using Groq Whisper API. Support
 - Press and hold to record audio
 - Transcription via Groq Whisper API
 - Automatic insertion at cursor
-- Visual feedback: button color change, pulse animation, activity indicator
-- Optional: keyboard themes, waveform visualization
+
 
 ## Setup Instructions
 1. Clone this repository:
@@ -24,8 +23,5 @@ Custom iOS keyboard that converts speech to text using Groq Whisper API. Support
 4. Release to stop recording and send audio to Whisper API
 5. Transcribed text appears at the cursor
 
-## Assumptions
-- Internet connection is required
-- Background noise may cause repeated words
-- API key must be valid and private
+
 
